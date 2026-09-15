@@ -1,4 +1,38 @@
-# deskcrew-rails
+<!-- deskcrew-header:start -->
+<p align="center">
+  <a href="https://deskcrew.io"><img src="https://deskcrew.io/logo.png" alt="DeskCrew" width="96" height="96"></a>
+</p>
+
+<h1 align="center">deskcrew-rails</h1>
+
+<p align="center"><b>Ruby on Rails gem for the DeskCrew support widget</b></p>
+
+<p align="center">A view helper or middleware for AI live chat, tickets and a help center, a generator, and a client to create tickets from your code.</p>
+
+<p align="center">
+  <a href="https://deskcrew.io"><b>Website</b></a> •
+  <a href="https://deskcrew.io/integrations"><b>Integrations</b></a> •
+  <a href="https://deskcrew.io/agents"><b>For agents</b></a> •
+  <a href="https://deskcrew.io/signup"><b>Sign up</b></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/webmilmind1/deskcrew-rails/stargazers"><img src="https://img.shields.io/github/stars/webmilmind1/deskcrew-rails?style=flat&logo=github&label=Stars&color=ffd33d" alt="GitHub stars"></a>
+  <a href="https://github.com/webmilmind1/deskcrew-rails"><img src="https://img.shields.io/github/license/webmilmind1/deskcrew-rails?style=flat&label=License&color=e3a82b" alt="License"></a>
+</p>
+
+<p align="center">
+  <a href="https://deskcrew.io"><img src="https://img.shields.io/badge/Visit_our_website-6366F1?style=for-the-badge&logoColor=white" alt="Visit our website"></a>
+  <a href="https://discord.gg/hdWZgrYDqB"><img src="https://img.shields.io/badge/Join_our_Discord-5865F2?style=for-the-badge&logoColor=white&logo=discord" alt="Join our Discord"></a>
+  <a href="https://x.com/getdeskcrew"><img src="https://img.shields.io/badge/Follow_%40getdeskcrew-000000?style=for-the-badge&logoColor=white&logo=x" alt="Follow @getdeskcrew"></a>
+  <a href="https://www.instagram.com/getdeskcrew"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logoColor=white&logo=instagram" alt="Instagram"></a>
+  <a href="https://mastodon.social/@deskcrew"><img src="https://img.shields.io/badge/Mastodon-6364FF?style=for-the-badge&logoColor=white&logo=mastodon" alt="Mastodon"></a>
+  <a href="https://www.youtube.com/channel/UCW7g7TLiUbnK8zWF513ckFA"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logoColor=white&logo=youtube" alt="YouTube"></a>
+  <a href="https://www.tiktok.com/@deskcrewhq"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logoColor=white&logo=tiktok" alt="TikTok"></a>
+</p>
+
+<p align="center"><i>⭐ Help more people find DeskCrew. Star this repo!</i></p>
+<!-- deskcrew-header:end -->
 
 ![DeskCrew widget on every Rails page](https://deskcrew.io/packages/deskcrew-rails.gif)
 
