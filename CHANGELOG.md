@@ -2,7 +2,7 @@
 
 ## 1.0.2
 
-- Source, changelog and issue links point at the standalone repository github.com/webmilmind1/deskcrew-rails. No code changes.
+- Source, changelog and issue links point at the standalone repository github.com/deskcrew-io/deskcrew-rails. No code changes.
 
 ## 1.0.1
 

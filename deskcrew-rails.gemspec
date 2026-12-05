@@ -23,9 +23,9 @@ Gem::Specification.new do |spec|
   spec.metadata = {
     "homepage_uri" => "https://deskcrew.io/integrations/rails",
     "documentation_uri" => "https://deskcrew.io/board/deskcrew/kb",
-    "source_code_uri" => "https://github.com/webmilmind1/deskcrew-rails",
-    "changelog_uri" => "https://github.com/webmilmind1/deskcrew-rails/blob/main/CHANGELOG.md",
-    "bug_tracker_uri" => "https://github.com/webmilmind1/deskcrew-rails/issues",
+    "source_code_uri" => "https://github.com/deskcrew-io/deskcrew-rails",
+    "changelog_uri" => "https://github.com/deskcrew-io/deskcrew-rails/blob/main/CHANGELOG.md",
+    "bug_tracker_uri" => "https://github.com/deskcrew-io/deskcrew-rails/issues",
     "rubygems_mfa_required" => "true"
   }
 
